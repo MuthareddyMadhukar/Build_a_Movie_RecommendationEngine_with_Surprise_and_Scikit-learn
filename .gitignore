@@ -1,0 +1,14 @@
+# Data
+data/
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pkl
+
+# Env
+.env
+
+# OS
+.DS_Store
